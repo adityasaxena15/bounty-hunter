@@ -1,6 +1,6 @@
 # Bounty & contribution feed
 
-_Updated 2026-11-29 10:50 UTC_
+_Updated 2026-11-30 12:05 UTC_
 
 ## 1. Start here: good first issues (build trust first)
 
@@ -8,12 +8,17 @@ Active repos, 100+ stars, no one assigned, few comments.
 
 | # | Repo | Issue | Stars | Lang | CONTRIBUTING | Comments | Updated |
 |---|------|-------|-------|------|--------------|----------|---------|
-| 1 | PipedreamHQ/pipedream | [[ACTION] Zoho Mail: Expand MCP & action coverage for full browser-parity mailbox](https://github.com/PipedreamHQ/pipedream/issues/22694) | 11,804 | JavaScript | yes | 0 | 2026-11-29 |
-| 2 | conorbronsdon/avoid-ai-writing | [Add RFC 3986 as one documentation-corpus source](https://github.com/conorbronsdon/avoid-ai-writing/issues/470) | 6,412 | JavaScript | yes | 1 | 2026-11-29 |
-| 3 | lingdojo/kana-dojo | [[good first issue, hacktoberfest] 🍚 Add new Video Game Quote 582 (good-first-iss](https://github.com/lingdojo/kana-dojo/issues/34828) | 3,929 | TypeScript | yes | 1 | 2026-11-29 |
-| 4 | thunder-id/thunderid | [Implement pnpm trustPolicy for secure and delayed dependency updates](https://github.com/thunder-id/thunderid/issues/2096) | 625 | Go | yes | 1 | 2026-11-29 |
-| 5 | prapaa-ai/agav | [fix(mcp): discover tools from later catalog pages](https://github.com/prapaa-ai/agav/issues/1028) | 204 | TypeScript | yes | 1 | 2026-11-29 |
-| 6 | pacocartones/free-llm-api-hub | [data: fix one official link reported as redirected](https://github.com/pacocartones/free-llm-api-hub/issues/1060) | 135 | JavaScript | yes | 2 | 2026-11-29 |
+| 1 | FailproofAI/failproofai | [Codex session cache write is not atomic — a torn write loses the whole cache](https://github.com/FailproofAI/failproofai/issues/689) | 10,464 | TypeScript | yes | 0 | 2026-11-30 |
+| 2 | FailproofAI/failproofai | [`COPILOT_TOOL_MAP` is missing `task` and `web_search` — `Task` policies silently](https://github.com/FailproofAI/failproofai/issues/690) | 10,464 | TypeScript | yes | 0 | 2026-11-30 |
+| 3 | FailproofAI/failproofai | [sanitize-* patterns miss common credential formats, and `sk-` matches inside ord](https://github.com/FailproofAI/failproofai/issues/1074) | 10,464 | TypeScript | yes | 0 | 2026-11-30 |
+| 4 | likec4/likec4 | [Feature request - inline tag declaration](https://github.com/likec4/likec4/issues/1675) | 6,191 | TypeScript | yes | 2 | 2026-11-30 |
+| 5 | lingdojo/kana-dojo | [[good first issue, hacktoberfest] 🍘 Add new Japanese Proverb 1483 (good-first-is](https://github.com/lingdojo/kana-dojo/issues/34882) | 3,937 | TypeScript | yes | 1 | 2026-11-30 |
+| 6 | lingdojo/kana-dojo | [[good first issue, hacktoberfest] 🎐 Add new Theme: Festival Gold (good-first-iss](https://github.com/lingdojo/kana-dojo/issues/34881) | 3,937 | TypeScript | yes | 1 | 2026-11-30 |
+| 7 | cdxgen/cdxgen | [Do not override spec-version for new dependency-track users](https://github.com/cdxgen/cdxgen/issues/499) | 1,133 | JavaScript | yes | 1 | 2026-11-30 |
+| 8 | shuxiachai/academic-commercialization-agent | [Translate saved-source credibility labels in the Sources tab](https://github.com/shuxiachai/academic-commercialization-agent/issues/619) | 812 | Python | yes | 2 | 2026-11-30 |
+| 9 | dlang/dub | [Dub ignore skipRegistry from dub settings file](https://github.com/dlang/dub/issues/2137) | 744 | D | yes | 2 | 2026-11-30 |
+| 10 | php/doc-en | [PHP 8.6 documentation tracker](https://github.com/php/doc-en/issues/5901) | 608 | XML | - | 0 | 2026-11-30 |
+| 11 | ai-dynamo/snapshot | [Support PVC for node-cache feature](https://github.com/ai-dynamo/snapshot/issues/1160) | 183 | Go | yes | 1 | 2026-11-30 |
 
 ## 2. Bounties (filtered for trust)
 
