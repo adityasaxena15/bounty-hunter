@@ -1,6 +1,6 @@
 # Bounty & contribution feed
 
-_Updated 2026-12-04 03:28 UTC_
+_Updated 2026-12-05 11:02 UTC_
 
 ## 1. Start here: good first issues (build trust first)
 
@@ -8,13 +8,20 @@ Active repos, 100+ stars, no one assigned, few comments.
 
 | # | Repo | Issue | Stars | Lang | CONTRIBUTING | Comments | Updated |
 |---|------|-------|-------|------|--------------|----------|---------|
-| 1 | koharu-rs/koharu | [Canvas copy and cut lose clipboard text on X11 without a clipboard manager](https://github.com/koharu-rs/koharu/issues/1626) | 6,915 | Rust | yes | 0 | 2026-12-04 |
-| 2 | koharu-rs/koharu | [A removed page left in the selection makes "Run" on selected pages fail and infl](https://github.com/koharu-rs/koharu/issues/1608) | 6,915 | Rust | yes | 0 | 2026-12-04 |
-| 3 | metasequoiaime/msime-windows | [[Feat] 词库页删除词条后列表不要跳回顶部](https://github.com/metasequoiaime/msime-windows/issues/1684) | 3,684 | C++ | yes | 0 | 2026-12-04 |
-| 4 | reticlehq/reticle | [flow_save last-journey after an act_and_wait saves an older steps journey](https://github.com/reticlehq/reticle/issues/2637) | 1,345 | TypeScript | yes | 0 | 2026-12-04 |
-| 5 | Far-Beyond-Pulsar/Pulsar-Native | [Dependency Dashboard](https://github.com/Far-Beyond-Pulsar/Pulsar-Native/issues/151) | 442 | Rust | yes | 2 | 2026-12-04 |
-| 6 | wuisabel-gif/MemWhale | [docs(snapshot): add mw snapshot to the man page and the shell completions](https://github.com/wuisabel-gif/MemWhale/issues/604) | 144 | Rust | yes | 1 | 2026-12-04 |
-| 7 | RenzoBeux/Dashboarr | [Add: Screenshot in Readme](https://github.com/RenzoBeux/Dashboarr/issues/37) | 404 | TypeScript | - | 1 | 2026-12-04 |
+| 1 | thaw-app/Thaw | [[Help wanted] Open work from the December review: tests, Sonar, Punkto, small bu](https://github.com/thaw-app/Thaw/issues/1788) | 13,028 | Swift | yes | 1 | 2026-12-05 |
+| 2 | lingdojo/kana-dojo | [[good first issue, hacktoberfest] 🎍 Add new Theme: Night Market (good-first-issu](https://github.com/lingdojo/kana-dojo/issues/35083) | 3,963 | TypeScript | yes | 1 | 2026-12-05 |
+| 3 | mxsm/rocketmq-rust | [[Doc📝] Document buffering and errors in RemotingCommandCodec::decode](https://github.com/mxsm/rocketmq-rust/issues/13642) | 1,559 | Rust | yes | 0 | 2026-12-05 |
+| 4 | mxsm/rocketmq-rust | [[Doc📝] Document how KVConfigManager::load handles missing, empty, and unreadable](https://github.com/mxsm/rocketmq-rust/issues/13641) | 1,559 | Rust | yes | 0 | 2026-12-05 |
+| 5 | mxsm/rocketmq-rust | [[Doc📝] Correct the documented count limit for asynchronous producer sends](https://github.com/mxsm/rocketmq-rust/issues/13640) | 1,559 | Rust | yes | 0 | 2026-12-05 |
+| 6 | ChurchCRM/CRM | [Handle an empty people cart in Admin CSV Export](https://github.com/ChurchCRM/CRM/issues/12634) | 1,009 | PHP | yes | 0 | 2026-12-05 |
+| 7 | Aletheore/Aletheore | [docs/README.md describes operations docs that are not in the repo](https://github.com/Aletheore/Aletheore/issues/1358) | 765 | Python | yes | 0 | 2026-12-05 |
+| 8 | Aletheore/Aletheore | [Endpoints: Sanic and Quart routes are labeled as Flask and have no tests](https://github.com/Aletheore/Aletheore/issues/1357) | 765 | Python | yes | 0 | 2026-12-05 |
+| 9 | Aletheore/Aletheore | [Endpoints: Javalin routes are not extracted](https://github.com/Aletheore/Aletheore/issues/1356) | 765 | Python | yes | 0 | 2026-12-05 |
+| 10 | shuxiachai/academic-commercialization-agent | [Let Enter confirm input method text in the search-plan topic field](https://github.com/shuxiachai/academic-commercialization-agent/issues/739) | 785 | Python | yes | 2 | 2026-12-05 |
+| 11 | AOSSIE-Org/PictoPy | [BUG:OnBoarding Page UI/UX is inconsistent.](https://github.com/AOSSIE-Org/PictoPy/issues/1807) | 327 | Python | yes | 1 | 2026-12-05 |
+| 12 | prapaa-ai/agav | [Show model output speed in the footer](https://github.com/prapaa-ai/agav/issues/1188) | 205 | TypeScript | yes | 1 | 2026-12-05 |
+| 13 | ocaml/ocaml.org | [Create a GitHub Action that Runs All the Cookbook Examples](https://github.com/ocaml/ocaml.org/issues/2786) | 196 | Markdown | yes | 2 | 2026-12-05 |
+| 14 | microsoft/vscode-containers | [Allow compose pause/unpause containers](https://github.com/microsoft/vscode-containers/issues/110) | 153 | TypeScript | yes | 2 | 2026-12-05 |
 
 ## 2. Bounties (filtered for trust)
 
