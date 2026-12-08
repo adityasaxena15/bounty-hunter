@@ -1,6 +1,6 @@
 # Bounty & contribution feed
 
-_Updated 2026-12-07 11:55 UTC_
+_Updated 2026-12-08 13:35 UTC_
 
 ## 1. Start here: good first issues (build trust first)
 
@@ -8,14 +8,16 @@ Active repos, 100+ stars, no one assigned, few comments.
 
 | # | Repo | Issue | Stars | Lang | CONTRIBUTING | Comments | Updated |
 |---|------|-------|-------|------|--------------|----------|---------|
-| 1 | zen-browser/desktop | [Little Zen inherits open sidebar state from the main browser window](https://github.com/zen-browser/desktop/issues/17076) | 46,188 | C++ | yes | 1 | 2026-12-07 |
-| 2 | lingdojo/kana-dojo | [[good first issue, hacktoberfest] 🍜 Add new Anime Quote 687 (good-first-issue)](https://github.com/lingdojo/kana-dojo/issues/35173) | 3,972 | TypeScript | yes | 1 | 2026-12-07 |
-| 3 | mxsm/rocketmq-rust | [[Enhancement✨] Update rcgen from 0.14.10 to 0.14.11 (cargo: rocketmq-ai/rocketmq](https://github.com/mxsm/rocketmq-rust/issues/13825) | 1,560 | Rust | yes | 0 | 2026-12-07 |
-| 4 | open-telemetry/opentelemetry-ebpf-instrumentation | [Add code-block language labels in util/BENCHMARK_README.md](https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation/issues/4085) | 650 | Go | yes | 1 | 2026-12-07 |
-| 5 | open-telemetry/opentelemetry-ebpf-instrumentation | [Add code-block language labels in java/README.md](https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation/issues/4084) | 650 | Go | yes | 1 | 2026-12-07 |
-| 6 | open-telemetry/opentelemetry-ebpf-instrumentation | [Add code-block language labels in tcp/postgres.md](https://github.com/open-telemetry/opentelemetry-ebpf-instrumentation/issues/4081) | 650 | Go | yes | 1 | 2026-12-07 |
-| 7 | shuxiachai/academic-commercialization-agent | [Sign out even when the server does not answer the sign-out request](https://github.com/shuxiachai/academic-commercialization-agent/issues/833) | 789 | Python | yes | 2 | 2026-12-07 |
-| 8 | brekkylab/backlot | [slack: a query string's names are read as sent, where real reads them as a body'](https://github.com/brekkylab/backlot/issues/863) | 227 | Python | yes | 1 | 2026-12-07 |
+| 1 | PrivateBin/PrivateBin | [Require/enforce test coverage in pull requests](https://github.com/PrivateBin/PrivateBin/issues/2167) | 8,796 | PHP | yes | 2 | 2026-12-08 |
+| 2 | lingdojo/kana-dojo | [[good first issue, hacktoberfest] 🌋 Add new Anime Quote 1267 (good-first-issue)](https://github.com/lingdojo/kana-dojo/issues/35222) | 3,980 | TypeScript | yes | 1 | 2026-12-08 |
+| 3 | mxsm/rocketmq-rust | [[Doc📝] Document the target broker restriction in DefaultElectPolicy::elect](https://github.com/mxsm/rocketmq-rust/issues/13906) | 1,560 | Rust | yes | 0 | 2026-12-08 |
+| 4 | mxsm/rocketmq-rust | [[Doc📝] Correct the validation scope documented on Broker Args::validate](https://github.com/mxsm/rocketmq-rust/issues/13905) | 1,560 | Rust | yes | 0 | 2026-12-08 |
+| 5 | mxsm/rocketmq-rust | [[Doc📝] Document the rejected eager warmup option on MappedFileBuilder](https://github.com/mxsm/rocketmq-rust/issues/13904) | 1,560 | Rust | yes | 0 | 2026-12-08 |
+| 6 | maester365/maester | [Proposal: Entra test for app registrations with wildcard or plain-http redirect ](https://github.com/maester365/maester/issues/2564) | 1,216 | PowerShell | yes | 0 | 2026-12-08 |
+| 7 | maester365/maester | [CISA.MS.AAD.6.1 fails for verified subdomains that inherit the password policy o](https://github.com/maester365/maester/issues/2918) | 1,216 | PowerShell | yes | 0 | 2026-12-08 |
+| 8 | maester365/maester | [🪲 MT.1036 doesn't read agent exclusions in Conditional Access policies](https://github.com/maester365/maester/issues/2835) | 1,216 | PowerShell | yes | 1 | 2026-12-08 |
+| 9 | elmohq/elmo | [Use the shared browserTimezone() helper instead of reading the timezone from Int](https://github.com/elmohq/elmo/issues/1334) | 823 | TypeScript | yes | 2 | 2026-12-08 |
+| 10 | wuisabel-gif/MemWhale | [ci(completions): syntax-check the fish completion in CI](https://github.com/wuisabel-gif/MemWhale/issues/695) | 143 | Rust | yes | 1 | 2026-12-08 |
 
 ## 2. Bounties (filtered for trust)
 
