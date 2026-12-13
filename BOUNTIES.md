@@ -1,6 +1,6 @@
 # Bounty & contribution feed
 
-_Updated 2026-12-12 17:11 UTC_
+_Updated 2026-12-13 16:29 UTC_
 
 ## 1. Start here: good first issues (build trust first)
 
@@ -8,19 +8,19 @@ Active repos, 100+ stars, no one assigned, few comments.
 
 | # | Repo | Issue | Stars | Lang | CONTRIBUTING | Comments | Updated |
 |---|------|-------|-------|------|--------------|----------|---------|
-| 1 | lfnovo/open-notebook | [feat(chat): start a new chat session in one click](https://github.com/lfnovo/open-notebook/issues/1713) | 42,782 | TypeScript | yes | 0 | 2026-12-12 |
-| 2 | lfnovo/open-notebook | [feat(chat): tell the model the current date](https://github.com/lfnovo/open-notebook/issues/1714) | 42,782 | TypeScript | yes | 1 | 2026-12-12 |
-| 3 | lingdojo/kana-dojo | [[good first issue, hacktoberfest] 🍁 Add new Japan Fact 2208 (good-first-issue)](https://github.com/lingdojo/kana-dojo/issues/35441) | 3,985 | TypeScript | yes | 1 | 2026-12-12 |
-| 4 | mxsm/rocketmq-rust | [[Doc📝] Explain the nonblocking mutex check in HAConnectionStateNotificationReque](https://github.com/mxsm/rocketmq-rust/issues/14278) | 1,561 | Rust | yes | 0 | 2026-12-12 |
-| 5 | mxsm/rocketmq-rust | [[Doc📝] Distinguish budget exhaustion from locker errors in MemoryLockManager Rus](https://github.com/mxsm/rocketmq-rust/issues/14277) | 1,561 | Rust | yes | 0 | 2026-12-12 |
-| 6 | mxsm/rocketmq-rust | [[Doc📝] Clarify when put_request_and_return_mapped_file returns Ok(None)](https://github.com/mxsm/rocketmq-rust/issues/14276) | 1,561 | Rust | yes | 0 | 2026-12-12 |
-| 7 | ChurchCRM/CRM | [Church-info POST: add CSRF protection](https://github.com/ChurchCRM/CRM/issues/13144) | 1,015 | PHP | yes | 0 | 2026-12-12 |
-| 8 | ChurchCRM/CRM | [Tests: coverage for the front-door fixes, and spec housekeeping](https://github.com/ChurchCRM/CRM/issues/13151) | 1,015 | PHP | yes | 0 | 2026-12-12 |
-| 9 | ChurchCRM/CRM | [Tests: error-path coverage for the front door (database actually down, non-Engli](https://github.com/ChurchCRM/CRM/issues/13150) | 1,015 | PHP | yes | 0 | 2026-12-12 |
-| 10 | unitystation/unitystation | [[Balance] Cures can get revealed by the in-game chemistry guide](https://github.com/unitystation/unitystation/issues/11410) | 737 | C# | yes | 0 | 2026-12-12 |
-| 11 | WingedGuardian/GENesis-AGI | [Docs still point readers at docs/plans/ files that were removed in #499](https://github.com/WingedGuardian/GENesis-AGI/issues/5400) | 106 | Python | yes | 0 | 2026-12-12 |
-| 12 | Berserk-hub150/skillhawk | [[Good First Issue] Add a SARIF-result tip [MC-015]](https://github.com/Berserk-hub150/skillhawk/issues/310) | 119 | JavaScript | yes | 2 | 2026-12-12 |
-| 13 | Berserk-hub150/skillhawk | [[Good First Issue] Add safe defaults guidance for Finding titles [MC-101]](https://github.com/Berserk-hub150/skillhawk/issues/311) | 119 | JavaScript | yes | 2 | 2026-12-12 |
+| 1 | isomorphic-git/isomorphic-git | [Clone with local-only repositories and branches](https://github.com/isomorphic-git/isomorphic-git/issues/1263) | 8,412 | JavaScript | yes | 2 | 2026-12-13 |
+| 2 | stdlib-js/stdlib | [Fix broken Markdown link: http://www.gutenberg.org/files/3201/3201.txt](https://github.com/stdlib-js/stdlib/issues/17027) | 6,052 | JavaScript | yes | 2 | 2026-12-13 |
+| 3 | topoteretes/cognee | [[Docs]: Update supported local models seems old/outdated](https://github.com/topoteretes/cognee/issues/7149) | 33,982 | Python | yes | 2 | 2026-12-13 |
+| 4 | lingdojo/kana-dojo | [[good first issue, hacktoberfest] 🍣 Add new Dialect Entry 766 (good-first-issue)](https://github.com/lingdojo/kana-dojo/issues/35485) | 3,986 | TypeScript | yes | 1 | 2026-12-13 |
+| 5 | neomjs/neo | [Run the Button ripple cleanup on the owned timer instead of setTimeout](https://github.com/neomjs/neo/issues/24241) | 3,345 | JavaScript | yes | 0 | 2026-12-13 |
+| 6 | neomjs/neo | [Keep the Glass House badge color across label updates](https://github.com/neomjs/neo/issues/24239) | 3,345 | JavaScript | yes | 0 | 2026-12-13 |
+| 7 | 200ok-ch/organice | [Ability to link to headers](https://github.com/200ok-ch/organice/issues/879) | 2,721 | JavaScript | yes | 1 | 2026-12-13 |
+| 8 | nastaso/cloudcertprep | [content(aif-c01): explain the wrong options in aif-q141](https://github.com/nastaso/cloudcertprep/issues/445) | 297 | TypeScript | yes | 0 | 2026-12-13 |
+| 9 | nastaso/cloudcertprep | [content(aif-c01): explain the wrong options in aif-q111](https://github.com/nastaso/cloudcertprep/issues/444) | 297 | TypeScript | yes | 0 | 2026-12-13 |
+| 10 | nastaso/cloudcertprep | [content(aif-c01): explain the wrong options in aif-q256](https://github.com/nastaso/cloudcertprep/issues/443) | 297 | TypeScript | yes | 0 | 2026-12-13 |
+| 11 | ember-bootstrap/ember-bootstrap | [BsNav LinkTo @current-when support](https://github.com/ember-bootstrap/ember-bootstrap/issues/1906) | 490 | JavaScript | yes | 2 | 2026-12-13 |
+| 12 | Valen-Team/Roller | [docs(examples): a cookbook for token-in, token-out collection with `--token-ids`](https://github.com/Valen-Team/Roller/issues/209) | 291 | Python | yes | 1 | 2026-12-13 |
+| 13 | SurveyController/SurveyController | [对配置向导添加键盘操作支持](https://github.com/SurveyController/SurveyController/issues/173) | 165 | Python | - | 0 | 2026-12-13 |
 
 ## 2. Bounties (filtered for trust)
 
