@@ -1,6 +1,6 @@
 # Bounty & contribution feed
 
-_Updated 2026-12-16 13:40 UTC_
+_Updated 2026-12-17 08:44 UTC_
 
 ## 1. Start here: good first issues (build trust first)
 
@@ -8,13 +8,15 @@ Active repos, 100+ stars, no one assigned, few comments.
 
 | # | Repo | Issue | Stars | Lang | CONTRIBUTING | Comments | Updated |
 |---|------|-------|-------|------|--------------|----------|---------|
-| 1 | lingdojo/kana-dojo | [[good first issue, hacktoberfest] 🦊 Add new Japanese Proverb 684 (good-first-iss](https://github.com/lingdojo/kana-dojo/issues/35621) | 4,001 | TypeScript | yes | 1 | 2026-12-16 |
-| 2 | mxsm/rocketmq-rust | [[Doc📝] Use the Rust method name in the StatsItemSet::del_value_by_infix_key exam](https://github.com/mxsm/rocketmq-rust/issues/14785) | 1,572 | Rust | yes | 0 | 2026-12-16 |
-| 3 | mxsm/rocketmq-rust | [[Doc📝] Describe the shared scheduler in PullMessageService::execute_pull_request](https://github.com/mxsm/rocketmq-rust/issues/14784) | 1,572 | Rust | yes | 0 | 2026-12-16 |
-| 4 | JuliaPlots/Plots.jl | [a theme, similar to Mathematica's monochrome theme](https://github.com/JuliaPlots/Plots.jl/issues/5226) | 1,967 | Julia | - | 0 | 2026-12-16 |
-| 5 | open-telemetry/opentelemetry-lambda | [Run rubocop on ruby code](https://github.com/open-telemetry/opentelemetry-lambda/issues/2893) | 430 | Go | yes | 0 | 2026-12-16 |
-| 6 | open-telemetry/opentelemetry-lambda | [Test JavaScript code on all supported runtimes](https://github.com/open-telemetry/opentelemetry-lambda/issues/2894) | 430 | Go | yes | 2 | 2026-12-16 |
-| 7 | crossplane-contrib/provider-upjet-aws | [aws_lightsail_domain_entry external-name template has a typo (.parameeters.targe](https://github.com/crossplane-contrib/provider-upjet-aws/issues/2370) | 220 | Go | - | 1 | 2026-12-16 |
+| 1 | lingdojo/kana-dojo | [[good first issue, hacktoberfest] 🧧 Add new Etiquette Tip 744 (good-first-issue)](https://github.com/lingdojo/kana-dojo/issues/35667) | 4,010 | TypeScript | yes | 1 | 2026-12-17 |
+| 2 | neomjs/neo | [Add in-class member filter and kind chips on Docs class overview pages](https://github.com/neomjs/neo/issues/24352) | 3,353 | JavaScript | yes | 0 | 2026-12-17 |
+| 3 | neomjs/neo | [Add ArrowUp/ArrowDown/Escape navigation and / shortcut to Docs search](https://github.com/neomjs/neo/issues/24351) | 3,353 | JavaScript | yes | 0 | 2026-12-17 |
+| 4 | neomjs/neo | [Show full inheritance chain and direct subclasses on Docs class pages](https://github.com/neomjs/neo/issues/24350) | 3,353 | JavaScript | yes | 0 | 2026-12-17 |
+| 5 | mxsm/rocketmq-rust | [[Doc📝] Attach the authentication strategy overview to its trait and document Aut](https://github.com/mxsm/rocketmq-rust/issues/14932) | 1,574 | Rust | yes | 0 | 2026-12-17 |
+| 6 | mxsm/rocketmq-rust | [[Doc📝] Document both optional inputs and the returned future of PopCallbackFn](https://github.com/mxsm/rocketmq-rust/issues/14931) | 1,574 | Rust | yes | 0 | 2026-12-17 |
+| 7 | mxsm/rocketmq-rust | [[Doc📝] Qualify the once-per-second write claim in LastUse Rustdoc](https://github.com/mxsm/rocketmq-rust/issues/14926) | 1,574 | Rust | yes | 0 | 2026-12-17 |
+| 8 | chunkhound/chunkhound | [CI: reduce macOS runner contention (queueing and cancelled macOS test shards)](https://github.com/chunkhound/chunkhound/issues/674) | 1,474 | Python | yes | 0 | 2026-12-17 |
+| 9 | DIGI-UW/OpenELIS-Global-2 | [fix(rest): return HTTP 404 instead of 200 OK when updating non-existent patient ](https://github.com/DIGI-UW/OpenELIS-Global-2/issues/5011) | 311 | Java | yes | 1 | 2026-12-17 |
 
 ## 2. Bounties (filtered for trust)
 
@@ -22,23 +24,19 @@ Repos with 50+ stars, active, older than 90 days, amounts up to $3,000. Still ve
 
 | # | Amount | Repo | Issue | Stars | Comments | Updated |
 |---|--------|------|-------|-------|----------|---------|
-| 1 | $2,000 | commaai/openpilot | [Ship Ubuntu 24.04 + mainline kernel to master](https://github.com/commaai/openpilot/issues/32386) | 64,740 | 12 | 2026-12-16 |
-| 2 | ? | vllm-project/vllm-omni | [[Bug]: [InferHunt] `RequestHS._stage_blocks` raises `ValueError("HS save rows ha](https://github.com/vllm-project/vllm-omni/issues/12439) | 8,409 | 1 | 2026-12-16 |
-| 3 | ? | google/bindiff | [Migrate yFiles dependency to a newer version](https://github.com/google/bindiff/issues/78) | 3,271 | 9 | 2026-12-16 |
-| 4 | ? | Ikalus1988/MisakaNet | [[Bounty] `appropriate shell way` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6715) | 547 | 0 | 2026-12-16 |
-| 5 | ? | Ikalus1988/MisakaNet | [[Bounty] `blocked bypassing diagnostic` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6714) | 547 | 0 | 2026-12-16 |
-| 6 | ? | Ikalus1988/MisakaNet | [[Bounty] `relevant returned search` — answer 2 linked question(s)](https://github.com/Ikalus1988/MisakaNet/issues/6716) | 547 | 1 | 2026-12-16 |
-| 7 | ? | XHToken/Spark-X2.6 | [HER Hack-Astron #9 \| Spark × SkillHub Hardware Challenge｜硬件实战挑战赛](https://github.com/XHToken/Spark-X2.6/issues/39) | 960 | 0 | 2026-12-16 |
-| 8 | $430 | SecureBananaLabs/bug-bounty | [Bug: Rate limiter should count malformed JSON before body parsing](https://github.com/SecureBananaLabs/bug-bounty/issues/1735) | 347 | 6 | 2026-12-15 |
-| 9 | ? | anthropics/claude-code | [[BUG] Claude Code repeatedly ignores CLAUDE.md security guidelines and exposes A](https://github.com/anthropics/claude-code/issues/2142) | 159,460 | 17 | 2026-12-16 |
-| 10 | ? | Limit-Theory-Redux/ltheory | [Factions: bounties and hunters for whoever wrongs a faction](https://github.com/Limit-Theory-Redux/ltheory/issues/764) | 100 | 1 | 2026-12-16 |
-| 11 | $430 | SecureBananaLabs/bug-bounty | [Bug: Proposal creation accepts records missing estimated duration](https://github.com/SecureBananaLabs/bug-bounty/issues/1739) | 347 | 7 | 2026-12-15 |
-| 12 | ? | runbox/runbox7 | [Contacts: Support preferred/primary email/tel](https://github.com/runbox/runbox7/issues/574) | 132 | 1 | 2026-12-16 |
-| 13 | $30 | openstreetmap-ng/openstreetmap-ng | [Element deep history view](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/15) | 255 | 5 | 2026-12-16 |
-| 14 | ? | SPLURT-Station/S.P.L.U.R.T-tg | [[BOUNTY] Suggestion #1378](https://github.com/SPLURT-Station/S.P.L.U.R.T-tg/issues/1470) | 65 | 3 | 2026-12-16 |
-| 15 | $650 | UnsafeLabs/Bounty-Hunters | [[ T3 Code ] Add multi-session management with device tracking and revocation](https://github.com/UnsafeLabs/Bounty-Hunters/issues/835) | 59 | 11 | 2026-12-14 |
-| 16 | $3,000 | commaai/opendbc | [[$3000 bounty] BYD port](https://github.com/commaai/opendbc/issues/2017) | 3,662 | 44 | 2026-12-16 |
-| 17 | $450 | UnsafeLabs/Bounty-Hunters | [[ T3 Code ] Add Effect.Stream-based streaming to Codex integration with backpres](https://github.com/UnsafeLabs/Bounty-Hunters/issues/845) | 59 | 17 | 2026-12-13 |
-| 18 | $700 | UnsafeLabs/Bounty-Hunters | [[ FastAPI ] Implement standardized pagination with offset and cursor support](https://github.com/UnsafeLabs/Bounty-Hunters/issues/802) | 59 | 25 | 2026-12-15 |
-| 19 | ? | Scottcjn/rustchain-bounties | [[BOUNTY: 5 RTC] docs: reconcile the two miner config paths (/opt/rustchain-miner](https://github.com/Scottcjn/rustchain-bounties/issues/17182) | 280 | 53 | 2026-12-15 |
-| 20 | $1,000 | HiveForensics-AI/knolo-core | [Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks)](https://github.com/HiveForensics-AI/knolo-core/issues/294) | 217 | 142 | 2026-12-16 |
+| 1 | ? | ethereum/ethereum-org-website | [Develp: ethereum.org staking listing form (draft)](https://github.com/ethereum/ethereum-org-website/issues/20225) | 6,003 | 1 | 2026-12-17 |
+| 2 | ? | vllm-project/vllm-omni | [[Bug]: [InferHunt] `RequestHS._stage_blocks` raises `ValueError("HS save rows ha](https://github.com/vllm-project/vllm-omni/issues/12439) | 8,424 | 1 | 2026-12-17 |
+| 3 | $430 | SecureBananaLabs/bug-bounty | [Bug: Rate limiter should count malformed JSON before body parsing](https://github.com/SecureBananaLabs/bug-bounty/issues/1735) | 347 | 6 | 2026-12-15 |
+| 4 | $430 | SecureBananaLabs/bug-bounty | [Bug: Proposal creation accepts records missing estimated duration](https://github.com/SecureBananaLabs/bug-bounty/issues/1739) | 347 | 7 | 2026-12-15 |
+| 5 | $30 | openstreetmap-ng/openstreetmap-ng | [Better mailbox tools](https://github.com/openstreetmap-ng/openstreetmap-ng/issues/165) | 255 | 6 | 2026-12-17 |
+| 6 | $650 | UnsafeLabs/Bounty-Hunters | [[ T3 Code ] Add multi-session management with device tracking and revocation](https://github.com/UnsafeLabs/Bounty-Hunters/issues/835) | 59 | 11 | 2026-12-14 |
+| 7 | ? | akkuea/akkuea | [[CONTRACTS] defi-rwa create_pool accepts any risk parameters, and a pool's risk ](https://github.com/akkuea/akkuea/issues/1468) | 156 | 7 | 2026-12-17 |
+| 8 | ? | akkuea/akkuea | [[CONTRACTS] game-land-token: transferring LAND to yourself mints the amount, and](https://github.com/akkuea/akkuea/issues/1470) | 156 | 11 | 2026-12-17 |
+| 9 | ? | huggingface/smolagents | [ENH: Add pre-tool-call authorization layer to MultiStepAgent](https://github.com/huggingface/smolagents/issues/2117) | 30,861 | 34 | 2026-12-17 |
+| 10 | $450 | UnsafeLabs/Bounty-Hunters | [[ T3 Code ] Add Effect.Stream-based streaming to Codex integration with backpres](https://github.com/UnsafeLabs/Bounty-Hunters/issues/845) | 59 | 17 | 2026-12-13 |
+| 11 | $700 | UnsafeLabs/Bounty-Hunters | [[ FastAPI ] Implement standardized pagination with offset and cursor support](https://github.com/UnsafeLabs/Bounty-Hunters/issues/802) | 59 | 25 | 2026-12-15 |
+| 12 | $50 | arakoodev/EdgeChains | [BOUNTY: integrate AWS Comprehend as a utility to redact data](https://github.com/arakoodev/EdgeChains/issues/290) | 435 | 142 | 2026-12-14 |
+| 13 | $1,000 | HiveForensics-AI/knolo-core | [Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks)](https://github.com/HiveForensics-AI/knolo-core/issues/294) | 218 | 157 | 2026-12-17 |
+| 14 | ? | x402-foundation/x402 | [Extension proposal: delivery-receipt attestation (proof-of-delivery for x402 res](https://github.com/x402-foundation/x402/issues/2833) | 6,874 | 189 | 2026-12-17 |
+| 15 | ? | onyx-dot-app/onyx | [Jira Service Management Connector](https://github.com/onyx-dot-app/onyx/issues/2281) | 33,836 | 218 | 2026-12-15 |
+| 16 | $780 | SecureBananaLabs/bug-bounty | [Pixel Art Creation with high Creative Thinking](https://github.com/SecureBananaLabs/bug-bounty/issues/80) | 347 | 492 | 2026-12-15 |
