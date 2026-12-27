@@ -1,6 +1,6 @@
 # Bounty & contribution feed
 
-_Updated 2026-12-26 08:55 UTC_
+_Updated 2026-12-27 09:15 UTC_
 
 ## 1. Start here: good first issues (build trust first)
 
@@ -8,30 +8,24 @@ Active repos, 100+ stars, no one assigned, few comments.
 
 | # | Repo | Issue | Stars | Lang | CONTRIBUTING | Comments | Updated |
 |---|------|-------|-------|------|--------------|----------|---------|
-| 1 | RunanywhereAI/runanywhere-sdks | [Run the pushStream cancellation tests in CI](https://github.com/RunanywhereAI/runanywhere-sdks/issues/1448) | 10,360 | C++ | yes | 0 | 2026-12-26 |
-| 2 | RunanywhereAI/runanywhere-sdks | [Make the proto adapters' documented failure behavior match the code](https://github.com/RunanywhereAI/runanywhere-sdks/issues/1397) | 10,360 | C++ | yes | 0 | 2026-12-25 |
-| 3 | RunanywhereAI/runanywhere-sdks | [Check seek results and handle empty files in the remaining platform adapters](https://github.com/RunanywhereAI/runanywhere-sdks/issues/1386) | 10,360 | C++ | yes | 0 | 2026-12-25 |
-| 4 | LearningCircuit/local-deep-research | [chat-message-actions.test.js bypasses Markdown rendering when checking saved Sou](https://github.com/LearningCircuit/local-deep-research/issues/11294) | 9,893 | Python | yes | 1 | 2026-12-26 |
-| 5 | LearningCircuit/local-deep-research | [settingsFormButtons() can pass on mobile without saving a setting](https://github.com/LearningCircuit/local-deep-research/issues/11292) | 9,893 | Python | yes | 1 | 2026-12-26 |
-| 6 | o3de/o3de | [Only EditorJointComponents in PhysX gem provides `PhysicsJointService`.](https://github.com/o3de/o3de/issues/16422) | 10,042 | C++ | yes | 1 | 2026-12-26 |
-| 7 | lingdojo/kana-dojo | [[good first issue, hacktoberfest] 🏯 Add new False Friend Pair 793 (good-first-is](https://github.com/lingdojo/kana-dojo/issues/36275) | 4,052 | TypeScript | yes | 0 | 2026-12-25 |
-| 8 | llvm/llvm-project | [[ADT] APSInt postfix operator++ and operator-- return the updated value](https://github.com/llvm/llvm-project/issues/255105) | 41,989 | LLVM | yes | 2 | 2026-12-26 |
-| 9 | lingdojo/kana-dojo | [[good first issue, hacktoberfest] 🍚 Add new Anime Quote 235 (good-first-issue)](https://github.com/lingdojo/kana-dojo/issues/36350) | 4,052 | TypeScript | yes | 1 | 2026-12-26 |
-| 10 | lingdojo/kana-dojo | [[good first issue, hacktoberfest] 🍥 Add new Trivia Question 945 (good-first-issu](https://github.com/lingdojo/kana-dojo/issues/36348) | 4,052 | TypeScript | yes | 1 | 2026-12-26 |
-| 11 | apache/lucenenet | [Remaining Documentation Bugs](https://github.com/apache/lucenenet/issues/969) | 2,420 | C# | yes | 1 | 2026-12-26 |
-| 12 | alichtman/shallow-backup | [Add option to set up a cronjob to back up regularly](https://github.com/alichtman/shallow-backup/issues/184) | 1,344 | Python | yes | 0 | 2026-12-26 |
-| 13 | SciML/OrdinaryDiffEq.jl | [Adaptive in-place `ISSEM` and `ISSEulerHeun` apply the wrong noise increment](https://github.com/SciML/OrdinaryDiffEq.jl/issues/5414) | 707 | Julia | yes | 1 | 2026-12-26 |
-| 14 | lrvx/lrvx | [`future_ctc_volatility` with a horizon of 1 returns zeros, infinities and NaN](https://github.com/lrvx/lrvx/issues/806) | 234 | C++ | yes | 0 | 2026-12-26 |
-| 15 | lrvx/lrvx | [`deflated_sharpe` and `whites_reality_check` give a confident answer when the in](https://github.com/lrvx/lrvx/issues/805) | 234 | C++ | yes | 0 | 2026-12-26 |
-| 16 | lrvx/lrvx | [SMA, Bollinger and CCI stay empty forever after one infinite value](https://github.com/lrvx/lrvx/issues/804) | 234 | C++ | yes | 0 | 2026-12-26 |
-| 17 | apache/hudi-rs | [Trim comma-separated table configs where they are parsed](https://github.com/apache/hudi-rs/issues/1628) | 288 | Rust | yes | 1 | 2026-12-26 |
-| 18 | defilantech/LLMKube | [[STORY] Helm NOTES that fit the cluster, and uninstall docs that list what stays](https://github.com/defilantech/LLMKube/issues/2420) | 285 | Go | yes | 1 | 2026-12-25 |
-| 19 | stigmer/stigmer | [On Linux without lsof, two of the CLI's tests fail on main before you change any](https://github.com/stigmer/stigmer/issues/4172) | 156 | TypeScript | yes | 0 | 2026-12-26 |
-| 20 | apache/hudi-rs | [Improve integration test CI time](https://github.com/apache/hudi-rs/issues/270) | 288 | Rust | yes | 2 | 2026-12-26 |
-| 21 | nazarli-shabnam/clevis | [feat(ui): compact the Notifications filter chips and show a count on each](https://github.com/nazarli-shabnam/clevis/issues/2409) | 143 | Python | yes | 1 | 2026-12-26 |
-| 22 | open-telemetry/opentelemetry-kotlin | [Kotlin loses the recording span when a span is made current from Java](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1937) | 170 | Kotlin | yes | 1 | 2026-12-26 |
-| 23 | open-telemetry/opentelemetry-kotlin | [Tracer creates spans with all-zero IDs when no span processor is configured](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1938) | 170 | Kotlin | yes | 1 | 2026-12-26 |
-| 24 | open-telemetry/opentelemetry-kotlin | [The OTLP max response size cannot be configured](https://github.com/open-telemetry/opentelemetry-kotlin/issues/1940) | 170 | Kotlin | yes | 1 | 2026-12-26 |
+| 1 | RunanywhereAI/runanywhere-sdks | [Show diffs for the hand-written proto-ts source files](https://github.com/RunanywhereAI/runanywhere-sdks/issues/1467) | 10,362 | C++ | yes | 0 | 2026-12-26 |
+| 2 | RunanywhereAI/runanywhere-sdks | [Run the pushStream cancellation tests in CI](https://github.com/RunanywhereAI/runanywhere-sdks/issues/1448) | 10,362 | C++ | yes | 0 | 2026-12-26 |
+| 3 | o3de/o3de | [Only EditorJointComponents in PhysX gem provides `PhysicsJointService`.](https://github.com/o3de/o3de/issues/16422) | 10,048 | C++ | yes | 1 | 2026-12-26 |
+| 4 | anchore/syft | [Syft generates different CycloneDX SBOMs from conan.lock depending on operating ](https://github.com/anchore/syft/issues/4242) | 10,132 | Go | yes | 2 | 2026-12-26 |
+| 5 | lingdojo/kana-dojo | [[good first issue, hacktoberfest] 🪭 Add new Dialect Entry 434 (good-first-issue)](https://github.com/lingdojo/kana-dojo/issues/36429) | 4,057 | TypeScript | yes | 1 | 2026-12-27 |
+| 6 | lingdojo/kana-dojo | [[good first issue, hacktoberfest] 🎐 Add new Japanese Idiom 422 (good-first-issue](https://github.com/lingdojo/kana-dojo/issues/36427) | 4,057 | TypeScript | yes | 1 | 2026-12-27 |
+| 7 | lingdojo/kana-dojo | [[good first issue, hacktoberfest] 🎏 Add new Video Game Quote 491 (good-first-iss](https://github.com/lingdojo/kana-dojo/issues/36425) | 4,057 | TypeScript | yes | 1 | 2026-12-27 |
+| 8 | graphistry/pygraphistry | [Evaluate backward-compatible PEP 810 lazy imports for optional dependencies](https://github.com/graphistry/pygraphistry/issues/3154) | 2,594 | Python | yes | 2 | 2026-12-27 |
+| 9 | mxsm/rocketmq-rust | [[Refactor♻️] Distinguish optional inputs from dispatch and registration results ](https://github.com/mxsm/rocketmq-rust/issues/16095) | 1,603 | Rust | yes | 0 | 2026-12-27 |
+| 10 | apache/lucenenet | [Remaining Documentation Bugs](https://github.com/apache/lucenenet/issues/969) | 2,420 | C# | yes | 1 | 2026-12-26 |
+| 11 | ChurchCRM/CRM | [Sign-in and password wording: one whole password-rule sentence counted in charac](https://github.com/ChurchCRM/CRM/issues/13145) | 1,029 | PHP | yes | 1 | 2026-12-27 |
+| 12 | KalarisLabs/research-agent-skills | [Check the README's short descriptions in 8 languages](https://github.com/KalarisLabs/research-agent-skills/issues/2067) | 339 | Python | yes | 0 | 2026-12-27 |
+| 13 | KalarisLabs/research-agent-skills | [`astropy`: say when not to use this skill](https://github.com/KalarisLabs/research-agent-skills/issues/2066) | 339 | Python | yes | 0 | 2026-12-27 |
+| 14 | KalarisLabs/research-agent-skills | [`networkx`: say when not to use this skill](https://github.com/KalarisLabs/research-agent-skills/issues/2065) | 339 | Python | yes | 0 | 2026-12-27 |
+| 15 | Ikalus1988/MisakaNet | [[Bounty][$0][content] 补齐 lesson 缺失的标准结构段（91 篇缺 Problem / Root Cause / Fix / Veri](https://github.com/Ikalus1988/MisakaNet/issues/7100) | 549 | Python | yes | 2 | 2026-12-27 |
+| 16 | Ikalus1988/MisakaNet | [[Bounty][$0][content] 补厚偏薄 lesson：正文 <600 字符的 119 篇（对应 GSC「已抓取未编入索引」）](https://github.com/Ikalus1988/MisakaNet/issues/7099) | 549 | Python | yes | 2 | 2026-12-27 |
+| 17 | kubestellar/console | [Workflow failure: Release](https://github.com/kubestellar/console/issues/26584) | 163 | TypeScript | yes | 1 | 2026-12-27 |
+| 18 | kubestellar/console | [🚨 weekly release failing](https://github.com/kubestellar/console/issues/26583) | 163 | TypeScript | yes | 1 | 2026-12-27 |
 
 ## 2. Bounties (filtered for trust)
 
@@ -39,23 +33,23 @@ Repos with 50+ stars, active, older than 90 days, amounts up to $3,000. Still ve
 
 | # | Amount | Repo | Issue | Stars | Comments | Updated |
 |---|--------|------|-------|-------|----------|---------|
-| 1 | $100 | firecrawl/firecrawl | [[Bounty Proposal $100] Python example: extract structured product data to CSV wi](https://github.com/firecrawl/firecrawl/issues/6660) | 224,115 | 2 | 2026-12-26 |
-| 2 | ? | vllm-project/vllm-omni | [[Bug]: Missing `.to(tl.int64)` on `row` index in `_indexed_scale_shift_kernel` /](https://github.com/vllm-project/vllm-omni/issues/13067) | 8,596 | 2 | 2026-12-26 |
-| 3 | $50 | NoFxAiOS/nofx | [[BOUNTY][Docs] Configuration Guide (EN + zh-CN) + https.md zh-CN translation — p](https://github.com/NoFxAiOS/nofx/issues/1575) | 13,484 | 4 | 2026-12-26 |
-| 4 | ? | Limit-Theory-Redux/ltheory | [Tests: the two tests for flying your own ships can stop before they get to it](https://github.com/Limit-Theory-Redux/ltheory/issues/1337) | 101 | 1 | 2026-12-26 |
-| 5 | $20 | shanalikhan/code-settings-sync | [Compare Local & Gist Settings \| Show & upload only changes ](https://github.com/shanalikhan/code-settings-sync/issues/508) | 4,092 | 20 | 2026-12-26 |
-| 6 | $430 | SecureBananaLabs/bug-bounty | [Bug: Rate limiter should count malformed JSON before body parsing](https://github.com/SecureBananaLabs/bug-bounty/issues/1735) | 347 | 7 | 2026-12-20 |
-| 7 | $430 | SecureBananaLabs/bug-bounty | [Bug: Proposal creation accepts records missing estimated duration](https://github.com/SecureBananaLabs/bug-bounty/issues/1739) | 347 | 8 | 2026-12-20 |
-| 8 | $650 | UnsafeLabs/Bounty-Hunters | [[ T3 Code ] Add multi-session management with device tracking and revocation](https://github.com/UnsafeLabs/Bounty-Hunters/issues/835) | 59 | 11 | 2026-12-14 |
-| 9 | ? | Psychronic-Games/RPGReactor | [Native speakers wanted: check the editor's translations](https://github.com/Psychronic-Games/RPGReactor/issues/148) | 77 | 6 | 2026-12-26 |
-| 10 | $450 | UnsafeLabs/Bounty-Hunters | [[ T3 Code ] Add Effect.Stream-based streaming to Codex integration with backpres](https://github.com/UnsafeLabs/Bounty-Hunters/issues/845) | 59 | 17 | 2026-12-13 |
-| 11 | $700 | UnsafeLabs/Bounty-Hunters | [[ FastAPI ] Implement standardized pagination with offset and cursor support](https://github.com/UnsafeLabs/Bounty-Hunters/issues/802) | 59 | 27 | 2026-12-25 |
-| 12 | ? | shanalikhan/code-settings-sync | [Suggestion: Allow upload to repository](https://github.com/shanalikhan/code-settings-sync/issues/413) | 4,092 | 46 | 2026-12-26 |
-| 13 | $120 | shanalikhan/code-settings-sync | [Considering disabled extensions](https://github.com/shanalikhan/code-settings-sync/issues/143) | 4,092 | 59 | 2026-12-26 |
-| 14 | ? | arakoodev/EdgeChains | [BOUNTY: add support for Google Palm2 API in javascript/typescript](https://github.com/arakoodev/EdgeChains/issues/279) | 435 | 79 | 2026-12-23 |
-| 15 | ? | highlight/highlight | [document sveltekit backend instrumentation](https://github.com/highlight/highlight/issues/8032) | 9,406 | 117 | 2026-12-17 |
-| 16 | ? | arakoodev/EdgeChains | [BOUNTY: add support for qdrant vector database in javascript sdk](https://github.com/arakoodev/EdgeChains/issues/273) | 435 | 122 | 2026-12-23 |
-| 17 | $50 | arakoodev/EdgeChains | [BOUNTY: integrate AWS Comprehend as a utility to redact data](https://github.com/arakoodev/EdgeChains/issues/290) | 435 | 147 | 2026-12-23 |
-| 18 | ? | onyx-dot-app/onyx | [Jira Service Management Connector](https://github.com/onyx-dot-app/onyx/issues/2281) | 33,936 | 225 | 2026-12-23 |
-| 19 | $430 | SecureBananaLabs/bug-bounty | [Technical Poem Generation and Content Creation](https://github.com/SecureBananaLabs/bug-bounty/issues/76) | 347 | 268 | 2026-12-21 |
-| 20 | $1,000 | HiveForensics-AI/knolo-core | [Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks)](https://github.com/HiveForensics-AI/knolo-core/issues/294) | 1,417 | 563 | 2026-12-26 |
+| 1 | $100 | firecrawl/firecrawl | [[Bounty Proposal $100] Python example: monitor a page for changes with Firecrawl](https://github.com/firecrawl/firecrawl/issues/6684) | 224,415 | 2 | 2026-12-27 |
+| 2 | ? | vllm-project/vllm-omni | [[Bug]: Diffusion output without LoRA changes after a LoRA request has run](https://github.com/vllm-project/vllm-omni/issues/13153) | 8,618 | 1 | 2026-12-27 |
+| 3 | ? | vllm-project/vllm-omni | [[Bug]: _mot_rms_norm_qk_kernel widens pid_tok to int64 but leaves loaded row_idx](https://github.com/vllm-project/vllm-omni/issues/13114) | 8,618 | 1 | 2026-12-27 |
+| 4 | $100 | activepieces/activepieces | [[Bounty Proposal][i18n] Simplified Chinese README (README.zh-CN.md) — US$100](https://github.com/activepieces/activepieces/issues/18669) | 26,328 | 3 | 2026-12-27 |
+| 5 | $50 | NoFxAiOS/nofx | [[BOUNTY][Docs] Simplified Chinese (zh-CN) official accounts / anti-impersonation](https://github.com/NoFxAiOS/nofx/issues/1800) | 13,485 | 4 | 2026-12-27 |
+| 6 | $25 | BasedHardware/omi | [[Bounty suggestion $25] parse_event_times ignores Google Calendar timeZone for f](https://github.com/BasedHardware/omi/issues/29851) | 14,257 | 5 | 2026-12-27 |
+| 7 | ? | zio/zio | [Status of Runtime Operation Logging](https://github.com/zio/zio/issues/9170) | 4,448 | 4 | 2026-12-27 |
+| 8 | ? | zio/zio | [Handling errors allows recovering from defects](https://github.com/zio/zio/issues/9874) | 4,448 | 9 | 2026-12-27 |
+| 9 | ? | cardano-foundation/developer-portal | [Report which examples the newest library releases would break](https://github.com/cardano-foundation/developer-portal/issues/2195) | 447 | 1 | 2026-12-27 |
+| 10 | ? | Ikalus1988/MisakaNet | [[Bounty][$0][content] 补齐 lesson 缺失的标准结构段（91 篇缺 Problem / Root Cause / Fix / Veri](https://github.com/Ikalus1988/MisakaNet/issues/7100) | 549 | 2 | 2026-12-27 |
+| 11 | ? | Ikalus1988/MisakaNet | [[Bounty][$0][content] 补厚偏薄 lesson：正文 <600 字符的 119 篇（对应 GSC「已抓取未编入索引」）](https://github.com/Ikalus1988/MisakaNet/issues/7099) | 549 | 2 | 2026-12-27 |
+| 12 | ? | Ikalus1988/MisakaNet | [[Standing][Good first issue][$0] 公开失败采集：把公开 issue 里的真实故障变成可核验 lesson（长期开放 · 不关闭）](https://github.com/Ikalus1988/MisakaNet/issues/6971) | 549 | 6 | 2026-12-27 |
+| 13 | $430 | SecureBananaLabs/bug-bounty | [Bug: Rate limiter should count malformed JSON before body parsing](https://github.com/SecureBananaLabs/bug-bounty/issues/1735) | 347 | 7 | 2026-12-20 |
+| 14 | $430 | SecureBananaLabs/bug-bounty | [Bug: Proposal creation accepts records missing estimated duration](https://github.com/SecureBananaLabs/bug-bounty/issues/1739) | 347 | 8 | 2026-12-20 |
+| 15 | $650 | UnsafeLabs/Bounty-Hunters | [[ T3 Code ] Add multi-session management with device tracking and revocation](https://github.com/UnsafeLabs/Bounty-Hunters/issues/835) | 59 | 11 | 2026-12-14 |
+| 16 | ? | zio/zio | [Creating highly optimized and specialized fiber mailbox](https://github.com/zio/zio/issues/8807) | 4,448 | 29 | 2026-12-27 |
+| 17 | $450 | UnsafeLabs/Bounty-Hunters | [[ T3 Code ] Add Effect.Stream-based streaming to Codex integration with backpres](https://github.com/UnsafeLabs/Bounty-Hunters/issues/845) | 59 | 17 | 2026-12-13 |
+| 18 | ? | wowsims/forever | [Measured proc rates (PPM) on Forever](https://github.com/wowsims/forever/issues/964) | 70 | 14 | 2026-12-27 |
+| 19 | $700 | UnsafeLabs/Bounty-Hunters | [[ FastAPI ] Implement standardized pagination with offset and cursor support](https://github.com/UnsafeLabs/Bounty-Hunters/issues/802) | 59 | 27 | 2026-12-25 |
+| 20 | ? | arakoodev/EdgeChains | [BOUNTY: add support for Google Palm2 API in javascript/typescript](https://github.com/arakoodev/EdgeChains/issues/279) | 435 | 79 | 2026-12-23 |
